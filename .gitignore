@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Local SQLite databases
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/*.db
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Test & debug artifacts
+coverage/
+*.log
+npm-debug.log*
+tsconfig.tsbuildinfo
+.DS_Store
+Thumbs.db
